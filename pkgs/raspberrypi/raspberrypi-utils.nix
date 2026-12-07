@@ -11,13 +11,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "raspberrypi-utils";
-  version = "0-unstable-2026-07-08";
+  version = "0-unstable-2026-12-02";
 
   src = fetchFromGitHub {
     owner = "raspberrypi";
     repo = "utils";
-    rev = "5edd399260b5081f9c1c96fc7f369b920d6732d1";
-    hash = "sha256-qxwASdmEH47oCjuPtboWuUkcNsw5j6eCSsWrNejpIMU=";
+    rev = "5c4dd6550911b84b9c58524ac1f082e1c506f0d1";
+    hash = "sha256-KdtmhifLXpywWNKLVBZJQH7hO7/QFR7/L7YqAS+f+jY=";
   };
 
   buildInputs = [
